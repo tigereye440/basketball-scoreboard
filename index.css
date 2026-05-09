@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: Digital-7;
+    src: url("./digital-7.ttf");
+}
+
+
+body {
+    margin: 0;
+    background: whitesmoke;
+}
+
+.timer {
+    font-family: 'Digital-7', sans-serif;
+    font-size: 50px;
+    text-align: center;
+    margin-top: 20px;
+    cursor: pointer;
+    background: #000;
+    width: 150px;
+    color: #aa0000;
+    
+}
+
+.container {
+    display: flex;
+    background: #0e0930;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 20px;
+    width: 70%;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 50px 20px;
+    border-radius: 10px;
+}
+
+.container div {
+    text-align: center;
+    margin: auto;
+}
+
+.team-h3 {
+    font-size: 30px;
+    color: whitesmoke;
+    font-family: Verdana, sans-serif;;
+}
+
+button {
+    cursor: pointer;
+}
+
+.score-container {
+    background: #000;
+    min-width: 80px;
+    width: 100%;
+    max-width: 100px;
+    height: 100px;
+    color: #aa0000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.round {
+    background: #000;
+    width: 100px;
+    height: 50px;
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.start-btn {
+    background: #000;
+    width: 150px;
+    height: 50px;
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.start-btn:hover {
+    width: 160px;
+    height: 60px;
+    font-size: 20px;
+}
+
+.round h3 {
+    font-size: 50px;
+    font-family: 'Digital-7', sans-serif;
+    color: #aa0000;
+}
+
+.timer h3{
+    margin: 0;
+}
+
+.score-container h3 {
+    font-size: 50px;
+    font-family: 'Digital-7', sans-serif;
+}
+
+.score-btns {
+    width: 100%;
+    max-width: 200px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.score-btn {
+    width: 50px;
+    height: 50px;
+    background: hsl(0deg 0% 80% / 80%);
+    color: #000000;
+    font-size: 20px;
+    margin-top: 5px;
+    border: 2px solid #aaaaaa;
+    font-family: 'Digital-7', sans-serif;
+}
+
+
+.increase-btns {
+    margin-bottom: 5px;
+}
+
+.control {
+    padding: 30px 20px;
+}
+
+.control div {
+    margin-bottom: 10px;
+}
+
+
+@media (max-width: 800px) {
+    .container {
+        align-items: center;
+        width: 90%;
+        top: 50%;
+        bottom: 50%;
+        transform: translateY(50%);
+        padding: 30px 15px;
+    }
+
+    .score-container h3 {
+        font-size: 50px;
+    }
+
+    .timer {
+        font-size: 35px;
+        width: 120px;
+    }
+
+    .round h3 {
+        font-size: 35px;
+    }
+
+    .score-btn {
+        width: 40px;
+        height: 40px;
+    }
+}
+
